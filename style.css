@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #1c242f;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-content{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    margin: 60px 0px 0px 30px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    
+}
+
+.mainheading{
+    color: white;
+    margin-bottom: 20px;
+    line-height: 33px;
+    font-size: 38px;
+}
+
+span{
+    color: #10b175;
+}
+
+p{
+    color: #8a8f9a;
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.gen-password{
+    background-color: #10b175;
+    border: none;
+    border-radius: 7px;
+    padding: 8px 10px;
+    color: white;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+hr{
+    width: 500px;
+    background-color: #223045;
+    border: none;
+    height: 2px;
+    margin-bottom: 20px;
+}
+
+.btns{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* margin-left: 100px; */
+}
+.btn{
+    background-color: #232e40;
+    border: none;
+    border-radius: 7px;
+    padding: 8px 25px;
+    /* text-align: center; */
+    color: white;
+    margin-bottom: 20px;
+    margin-right: 20px;
+    width: 240px;
+    height: 35px;
+    cursor: pointer;
+    color: #10b175;
+    font-size: 15px;
+    
+    /* font-size: px; */
+}
+
+.btn:focus{
+    background-color: #10b175;
+    border: none;
+    border-radius: 7px;
+    padding: 8px 25px;
+    /* text-align: center; */
+    color: white;
+    margin-bottom: 20px;
+    margin-right: 20px;
+    width: 240px;
+    height: 35px;
+    cursor: pointer;
+    color: #232e40;
+    font-size: 15px;
+}
+
+.msg{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0px auto;
+    /* justify-content: center; */
+    /* text-align: center; */
+}
+
+h5{
+    color: #8a8f9a;
+    font-weight: lighter;
+
+}

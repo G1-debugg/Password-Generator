@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Password Generator</title>
+</head>
+
+<body>
+    <div class="main-content">
+        <h1 class="mainheading">Generate a <br><span>random password</span></h1>
+        <p>Never use an insecure password again.</p>
+        <button class="gen-password" onclick="genPassword()">Generate passwords</button>
+        <hr>
+        <div class="btns">
+            <button class="btn" id="genpass1" onclick="copyPass1()"></button>
+            <button class="btn" id="genpass2" onclick="copyPass2()"></button>
+        </div>
+        <div class="msg">
+            <h5>Click to copy the password</h5>
+            <h5 id="copymessage1"></h5>
+            <h5 id="copymessage2"></h5>
+        </div>
+        <script src="script.js"></script>
+    </div>
+</body>
+
+</html>
